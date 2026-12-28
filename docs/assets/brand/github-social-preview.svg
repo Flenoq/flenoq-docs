@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640"><rect width="1280" height="640" fill="#10283F"/>
+<path d="M930 0H1280V640H1080L770 330Z" fill="#15334B"/>
+<g opacity=".09" transform="translate(825 65) scale(6.7)"><path fill="#FFFFFF" d="M12 25 48 10 84 23 84 39 48 26 28 34 28 75 12 82Z"/><path fill="#36D6BD" d="M35 42 65 31 65 47 35 58Z"/></g>
+<rect x="76" y="106" width="50" height="5" rx="2.5" fill="#36D6BD"/>
+<g transform="translate(72 167) scale(1.7)"><path fill="#FFFFFF" d="M12 25 48 10 84 23 84 39 48 26 28 34 28 75 12 82Z"/><path fill="#36D6BD" d="M35 42 65 31 65 47 35 58Z"/></g>
+<g transform="translate(72 167) scale(1.7)"><ns0:g xmlns:ns0="http://www.w3.org/2000/svg" transform="translate(101 5)"><ns0:g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><ns0:path d="M5 64V12H37 M5 36H30" /><ns0:path d="M48 10V64" /><ns0:path d="M65 45H99 C99 34 93 27 82 27 C70 27 64 36 64 46 C64 58 72 65 84 65 C90 65 96 63 100 59" /><ns0:path d="M112 64V29 M112 42 C114 32 120 27 130 27 C140 27 146 34 146 45 V64" /><ns0:path d="M176 27 C164 27 157 35 157 46 C157 58 164 65 176 65 C188 65 195 58 195 46 C195 35 188 27 176 27Z" /><ns0:path d="M224 27 C213 27 206 35 206 46 C206 58 213 65 224 65 C235 65 242 57 242 46 C242 35 235 27 224 27Z M242 29V77" /></ns0:g></ns0:g></g>
+<text x="76" y="405" font-family="Helvetica,Arial,sans-serif" font-size="35" font-weight="600" fill="#FFFFFF">Open-source email platform</text>
+<text x="76" y="455" font-family="Helvetica,Arial,sans-serif" font-size="23" fill="#8CE9DA">Self-hosted · Multi-tenant</text></svg>

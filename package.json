@@ -1,0 +1,13 @@
+{
+  "name": "flenoq-docs",
+  "private": true,
+  "packageManager": "bun@1.2.21",
+  "scripts": {
+    "setup": "uv sync --locked",
+    "dev": "bun run build && python3 -m http.server 8000 --directory site",
+    "dev:es": "uv run --locked zensical serve -f zensical.es.toml",
+    "dev:en": "uv run --locked zensical serve -f zensical.toml",
+    "build": "uv run --locked zensical build -f zensical.toml --clean --strict && uv run --locked zensical build -f zensical.es.toml --clean --strict && python3 scripts/finalize-site.py",
+    "check": "bun run build && python3 scripts/check-docs.py"
+  }
+}

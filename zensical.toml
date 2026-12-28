@@ -1,0 +1,67 @@
+[project]
+site_name = "Flenoq"
+site_description = "Flenoq public documentation"
+docs_dir = "docs-en"
+site_dir = "site"
+extra_css = ["stylesheets/brand.css"]
+nav = [
+  { "Get started" = [
+    { "Overview" = "index.md" },
+    { "First email" = "guides/first-email.md" },
+  ] },
+  { "Guides" = [
+    { "Overview" = "guides/index.md" },
+    { "Sandbox" = "guides/sandbox.md" },
+    { "MJML" = "guides/mjml.md" },
+    { "Import contacts" = "guides/import-contacts.md" },
+  ] },
+  { "Product" = [
+    { "Overview" = "product/index.md" },
+    { "Tenants and workspaces" = "product/workspaces.md" },
+    { "Delivery" = "product/delivery.md" },
+    { "Templates and blocks" = "product/templates.md" },
+    { "Audience" = "product/audience.md" },
+    { "Campaigns and automations" = "product/campaigns.md" },
+  ] },
+  { "CLI" = [
+    { "Introduction" = "cli/index.md" },
+    { "Access and contexts" = "cli/contextos.md" },
+    { "Providers and messages" = "cli/mensajes.md" },
+    { "Templates and blocks" = "cli/plantillas.md" },
+    { "Contacts and segments" = "cli/contactos.md" },
+    { "Campaigns and automations" = "cli/campanas.md" },
+    { "Operations and reference" = "cli/operacion.md" },
+  ] },
+  { "Developers" = [
+    { "API" = "api.md" },
+    { "MCP" = "mcp.md" },
+  ] },
+  { "Self-hosting" = [
+    { "Installation" = "installation.md" },
+    { "Security" = "security.md" },
+    { "Operations" = "operations.md" },
+  ] },
+  { "Contributing" = "contributing.md" },
+]
+
+[project.theme]
+features = ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top"]
+language = "en"
+logo = "assets/brand/isotipo.svg"
+favicon = "assets/brand/icono-app.svg"
+palette = [
+  { scheme = "default", toggle = { icon = "material/brightness-7", name = "Dark mode" } },
+  { scheme = "slate", toggle = { icon = "material/brightness-4", name = "Light mode" } },
+]
+
+[project.extra]
+generator = false
+alternate = [
+  { name = "Español", link = "/es/", lang = "es" },
+  { name = "English", link = "/", lang = "en" },
+]
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/Flenoq"
+name = "Flenoq on GitHub"

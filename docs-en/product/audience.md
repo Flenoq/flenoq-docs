@@ -1,7 +1,17 @@
-# Contacts and segments
+# Contacts, lists and segments
 
-Contacts store profile information. Lists track subscriptions, while segments select contacts using rules. Events can supply behavioral data for those rules.
+![Concept diagram: Contact → List / consent → Segment rules](../assets/concepts/audience.svg)
 
-Imports do not subscribe contacts automatically. Keep consent separate from profile data and follow pagination cursors when retrieving results.
+A contact holds profile data. A list records subscriptions; a segment selects contacts using rules. Events provide activity that can be used for segmentation.
 
-See [import contacts](../guides/import-contacts.md) and [audience commands](../cli/contactos.md).
+Importing profiles does not grant subscriptions. Record consent and its source separately. Preview rules before using a segment as an audience.
+
+**Shared workflow:** [import contacts](../guides/import-contacts.md).
+
+**Tools:** [Web app](../console/audience.md) · [CLI](../cli/contactos.md).
+
+## Related concepts
+
+- [Contacts](contacts.md)
+- [Lists](lists.md)
+- [Segments](segments.md)

@@ -1,29 +1,12 @@
-# Crear una plantilla MJML
+# Crear y validar contenido reutilizable
 
-En la consola puedes crear la plantilla con bloques, sin escribir MJML. La CLI sigue aceptando el mismo código fuente. Guarda el MJML en un archivo y usa variables para personalizar el contenido. Las versiones son inmutables.
+**Objetivo:** preparar una versión de plantilla verificable antes de usarla en envíos.
 
-Guarda esto como `welcome.mjml`:
+**Concepto:** [plantillas y bloques](../product/templates.md).
 
-```xml
-<mjml>
-  <mj-body>
-    <mj-section><mj-column>
-      <mj-text>Hello {{.Name}}</mj-text>
-    </mj-column></mj-section>
-  </mj-body>
-</mjml>
-```
+1. Define nombre, asunto y contenido MJML o HTML. Identifica las variables necesarias; sus nombres distinguen mayúsculas.
+2. Si reutilizas un fragmento, guarda un bloque y referencia su clave y versión.
+3. Previsualiza con valores representativos. Corrige los errores de compilación y comprueba el texto y la presentación.
+4. Guarda la versión. Los envíos y notificaciones deben referenciar la versión elegida; guardar otra no cambia la anterior.
 
-```sh
-flenoq templates create --name Welcome --subject 'Hello {{.Name}}' --mjml-file welcome.mjml
-flenoq templates list
-flenoq templates render TEMPLATE_UUID --var Name=Ana --html-out preview.html
-```
-
-Revisa la vista previa y envía con el ID de versión devuelto por la API:
-
-```sh
-flenoq messages send --to recipient@example.com --template-version VERSION_UUID --var Name=Ana --idempotency-key welcome-001
-```
-
-Para componentes compartidos, consulta los [bloques de plantilla](../cli/plantillas.md).
+**Cómo hacerlo:** [Webapp](../console/content.md) · [CLI](../cli/plantillas.md).

@@ -24,3 +24,55 @@
 [data-md-color-scheme="slate"] .md-nav__button.md-logo img {
   content: url("../assets/brand/isotipo-invertido.svg");
 }
+
+/* Zensical copies heading markup into the table of contents.
+   Keep the status icon in the navigation only; no JavaScript cloning. */
+.md-typeset :is(h2, h3, h4) .status-badge { display: none; }
+.md-nav__link .md-ellipsis {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.md-nav__link .md-typeset {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: .4rem;
+}
+.status-badge {
+  display: inline-flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  color: inherit;
+  background: none;
+  vertical-align: middle;
+  cursor: help;
+}
+.md-nav__link .status-badge {
+  margin-left: auto;
+  font-size: .85rem;
+  opacity: .8;
+}
+.status-badge::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + .4rem);
+  right: 0;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .3rem;
+  padding: .3rem .55rem;
+  font-size: .65rem;
+  font-weight: 500;
+  white-space: nowrap;
+  visibility: hidden;
+  z-index: 5;
+  pointer-events: none;
+}
+.md-nav__link:hover .status-badge::after,
+.md-nav__link:focus-visible .status-badge::after,
+.status-badge:focus-visible::after { visibility: visible; }
+.status-new { color: inherit; }

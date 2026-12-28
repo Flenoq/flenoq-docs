@@ -1,5 +1,7 @@
 # Operations and reference
 
+[Shared guide](../guides/operations.md) · [Concepts](../product/operations.md) · [Web app](../console/operations.md)
+
 ## Output formats
 
 Commands show readable tables or fields by default. Use the global option for JSON:

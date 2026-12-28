@@ -1,5 +1,7 @@
 # Operación y referencia
 
+[Guía común](../guides/operations.md) · [Conceptos](../product/operations.md) · [Webapp](../console/operations.md)
+
 ## Formatos de salida
 
 Los comandos muestran tablas o campos legibles por defecto. Para obtener JSON, usa la opción global:

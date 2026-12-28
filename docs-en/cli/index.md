@@ -6,6 +6,8 @@ secure credential store.
 
 ## Get started
 
+Start with the [shared guides](../guides/index.md) for the workflow. See [recipes](recipes.md) for runnable examples.
+
 1. Install the binary distributed by your organization.
 2. [Sign in and select a context](contextos.md).
 3. [Configure a provider and send a message](mensajes.md).

@@ -7,37 +7,85 @@ extra_css = ["stylesheets/brand.css"]
 nav = [
   { "Primeros pasos" = [
     { "Inicio" = "index.md" },
-    { "Primer email" = "guides/first-email.md" },
   ] },
-  { "Guías" = [
-    { "Inicio" = "guides/index.md" },
-    { "Pruebas" = "guides/sandbox.md" },
-    { "MJML" = "guides/mjml.md" },
-    { "Importar contactos" = "guides/import-contacts.md" },
+  { "Instalación y configuración" = [
+    { "Instalación" = [
+      { "Instalación" = "instalacion/index.md" },
+      { "Docker Compose" = "instalacion/docker-compose.md" },
+      { "Kubernetes" = "instalacion/kubernetes.md" },
+    ] },
+    { "Configuración" = [
+      { "Configuración" = "configuracion/index.md" },
+      { "Primer inicio" = "configuracion/first-setup.md" },
+      { "Identidad y OIDC" = "configuracion/oidc.md" },
+      { "Correo de plataforma" = "configuracion/platform-email.md" },
+    ] },
   ] },
-  { "Producto" = [
+  { "Conceptos" = [
     { "Inicio" = "product/index.md" },
-    { "Tenants y workspaces" = "product/workspaces.md" },
-    { "Entrega" = "product/delivery.md" },
-    { "Plantillas y bloques" = "product/templates.md" },
-    { "Audiencia" = "product/audience.md" },
-    { "Campañas y automatizaciones" = "product/campaigns.md" },
+    { "Organización" = [
+      { "Tenants" = "product/tenants.md" },
+      { "Workspaces" = "product/workspaces.md" },
+    ] },
+    { "Mensajería" = [
+      { "Proveedores" = "product/providers.md" },
+      { "Estados de entrega" = "product/delivery-states.md" },
+      { "Notificaciones" = "product/notifications.md" },
+    ] },
+    { "Contenido" = [
+      { "Plantillas" = "product/templates-only.md" },
+      { "Bloques" = "product/blocks.md" },
+    ] },
+    { "Audiencia" = [
+      { "Contactos" = "product/contacts.md" },
+      { "Listas" = "product/lists.md" },
+      { "Segmentos" = "product/segments.md" },
+    ] },
+    { "Interacción" = [
+      { "Campañas" = "product/campaigns-only.md" },
+      { "Automatizaciones" = "product/automations.md" },
+    ] },
+    { "Operaciones" = [
+      { "Auditoría" = "product/audit.md" },
+      { "Retención" = "product/retention.md" },
+      { "Medición" = "product/measurement.md" },
+    ] },
   ] },
-  { "CLI" = [
+  { "Guías comunes" = [
+    { "Inicio" = "guides/index.md" },
+    { "Primer email" = "guides/first-email.md" },
+    { "Pruebas" = "guides/sandbox.md" },
+    { "Contenido reutilizable" = "guides/mjml.md" },
+    { "Notificaciones" = "guides/notifications.md" },
+    { "Importar contactos" = "guides/import-contacts.md" },
+    { "Campañas y automatizaciones" = "guides/campaigns.md" },
+    { "Entrega y retención" = "guides/operations.md" },
+  ] },
+  { "Aplicación web" = [
+    { "Inicio" = "console/index.md" },
+    { "Primer mensaje" = "console/first-send.md" },
+    { "Plantillas y bloques" = "console/content.md" },
+    { "Notificaciones y mensajes" = "console/notifications.md" },
+    { "Audiencia" = "console/audience.md" },
+    { "Campañas y automatizaciones" = "console/campaigns.md" },
+    { "Entrega y operaciones" = "console/operations.md" },
+    { "Cuenta e integraciones" = "console/account.md" },
+  ] },
+  { "Referencia CLI" = [
     { "Introducción" = "cli/index.md" },
     { "Acceso y contextos" = "cli/contextos.md" },
     { "Proveedores y mensajes" = "cli/mensajes.md" },
     { "Plantillas y bloques" = "cli/plantillas.md" },
     { "Contactos y segmentos" = "cli/contactos.md" },
     { "Campañas y automatizaciones" = "cli/campanas.md" },
-    { "Operación y referencia" = "cli/operacion.md" },
+    { "Operación" = "cli/operacion.md" },
+    { "Recetas" = "cli/recipes.md" },
   ] },
   { "Desarrollo" = [
     { "API" = "api.md" },
     { "MCP" = "mcp.md" },
   ] },
-  { "Autoalojamiento" = [
-    { "Instalación" = "instalacion.md" },
+  { "Administración" = [
     { "Seguridad" = "seguridad.md" },
     { "Operación" = "operations.md" },
   ] },

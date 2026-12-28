@@ -1,5 +1,7 @@
 # Contacts, lists and segments
 
+[Shared guide](../guides/import-contacts.md) · [Concepts](../product/audience.md) · [Web app](../console/audience.md)
+
 Request `contacts:read`, `contacts:write`, `lists:read`, `lists:write`,
 `events:read`, `events:write` and `segments:read` / `segments:write` as needed.
 

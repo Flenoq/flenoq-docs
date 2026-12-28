@@ -1,22 +1,14 @@
-# Usar un proveedor de pruebas
+# Probar sin entregar correo externo
 
-El tipo `test` acepta el envío dentro de Flenoq y no entrega el correo a ningún servidor:
+**Objetivo:** verificar el flujo de admisión y procesamiento sin enviar correo a personas.
 
-```sh
-flenoq config email-providers add -t test --name Capture --from sender@example.com --limit 10
-```
+**Concepto:** [proveedores y entrega](../product/delivery.md).
 
-También puedes apuntar un SMTP a un servicio de captura como Mailpit configurado sin retransmisión externa.
+1. Decide si necesitas el proveedor interno de tipo test o un servidor SMTP de captura aislado. El primero acepta sin llamadas externas; el segundo permite inspeccionar el correo capturado y debe impedir el relay.
+2. Configura el proveedor en el workspace. Para SMTP, valida host, TLS y credenciales sin exponer secretos.
+3. Selecciona ese proveedor para el envío o verifica cuidadosamente el predeterminado. No asumas que una ruta real es segura.
+4. Envía un mensaje de prueba y revisa su estado. Si usas captura SMTP, comprueba también el buzón de captura.
 
-```sh
-flenoq config email-providers add -t smtp --name Sandbox --host mailpit.example.com --port 587 --tls starttls --auth none --from sender@example.com --limit 10
-flenoq config email-providers list
-```
+El modo de retención es distinto: deja mensajes retenidos para revisión y no los libera al desactivarlo.
 
-Configura TLS y la confianza del certificado en el servicio de captura. Sustituye el host y puerto por los de tu servicio.
-
-```sh
-printf '%s' '{"to":"recipient@example.com","subject":"Sandbox","html":"<p>Test</p>"}' | flenoq messages send --provider Sandbox --idempotency-key sandbox-001
-```
-
-Consulta el servicio de captura para ver el email. Un proveedor desconocido o ambiguo se rechaza; no se usa el de producción como alternativa. El modo de retención del workspace, si está activado, sigue aplicándose.
+**Cómo hacerlo:** [Webapp](../console/first-send.md) · [CLI](../cli/mensajes.md).

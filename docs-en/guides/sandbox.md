@@ -1,22 +1,14 @@
-# Use a sandbox provider
+# Test without external delivery
 
-The `test` type accepts the send inside Flenoq and does not deliver mail to any server:
+**Goal:** verify admission and processing without sending mail to people.
 
-```sh
-flenoq config email-providers add -t test --name Capture --from sender@example.com --limit 10
-```
+**Concept:** [providers and delivery](../product/delivery.md).
 
-You can also point SMTP at a capture service such as Mailpit configured without outbound relay.
+1. Decide whether you need the internal test provider or an isolated SMTP capture server. The former accepts without external calls; the latter lets you inspect captured mail and must prevent relay.
+2. Configure the provider in the workspace. For SMTP, validate host, TLS and credentials without exposing secrets.
+3. Select that provider for the send or carefully check the default. Do not assume a real route is safe.
+4. Send a test message and inspect its status. For SMTP capture, also inspect the capture inbox.
 
-```sh
-flenoq config email-providers add -t smtp --name Sandbox --host mailpit.example.com --port 587 --tls starttls --auth none --from sender@example.com --limit 10
-flenoq config email-providers list
-```
+Hold mode is different: it holds messages for review and does not release them when disabled.
 
-Use TLS on the capture endpoint and configure its certificate trust. Replace the host and port with your capture service's settings.
-
-```sh
-printf '%s' '{"to":"recipient@example.com","subject":"Sandbox","html":"<p>Test</p>"}' | flenoq messages send --provider Sandbox --idempotency-key sandbox-001
-```
-
-Inspect the capture service to see the email. An unknown or ambiguous provider is rejected; it does not fall back to production. The workspace's hold mode, if enabled, still applies.
+**How to:** [Web app](../console/first-send.md) · [CLI](../cli/mensajes.md).

@@ -1,7 +1,17 @@
-# Contactos y segmentos
+# Contactos, listas y segmentos
 
-Los contactos guardan información de perfil. Las listas registran suscripciones y los segmentos seleccionan contactos mediante reglas. Los eventos pueden aportar datos de comportamiento para esas reglas.
+![Diagrama conceptual: Contacto → Lista / consentimiento → Reglas de segmento](../assets/concepts/audience.svg)
 
-Las importaciones no suscriben contactos automáticamente. Separa el consentimiento de los datos del perfil y sigue los cursores al consultar resultados.
+Un contacto contiene datos de perfil. Una lista registra suscripciones; un segmento selecciona contactos mediante reglas. Los eventos aportan actividad que puede utilizarse para segmentar.
 
-Consulta [importar contactos](../guides/import-contacts.md) y [comandos de audiencia](../cli/contactos.md).
+Importar perfiles no concede suscripciones. Registra el consentimiento y su origen por separado. Previsualiza las reglas antes de usar un segmento como audiencia.
+
+**Flujo común:** [importar contactos](../guides/import-contacts.md).
+
+**Herramientas:** [Webapp](../console/audience.md) · [CLI](../cli/contactos.md).
+
+## Conceptos relacionados
+
+- [Contactos](contacts.md)
+- [Listas](lists.md)
+- [Segmentos](segments.md)

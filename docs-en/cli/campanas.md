@@ -1,5 +1,7 @@
 # Campaigns and automations
 
+[Shared guide](../guides/campaigns.md) · [Concepts](../product/campaigns.md) · [Web app](../console/campaigns.md)
+
 Campaigns use lists, templates and outbound providers. Review eligible
 recipients and variables before scheduling. Request `campaigns:read` /
 `campaigns:write` as appropriate.

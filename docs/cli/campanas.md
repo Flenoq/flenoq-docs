@@ -1,5 +1,7 @@
 # Campañas y automatizaciones
 
+[Guía común](../guides/campaigns.md) · [Conceptos](../product/campaigns.md) · [Webapp](../console/campaigns.md)
+
 Las campañas utilizan listas, plantillas y proveedores de salida. Revisa
 destinatarios elegibles y variables antes de programar. Solicita los scopes
 `campaigns:read` / `campaigns:write` según corresponda.

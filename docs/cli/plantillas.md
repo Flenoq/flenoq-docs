@@ -1,5 +1,7 @@
 # Plantillas y bloques
 
+[Guía común](../guides/mjml.md) · [Conceptos](../product/templates.md) · [Webapp](../console/content.md)
+
 Solicita `templates:read` o `templates:write` según la operación. Las versiones
 son inmutables: actualizar crea una nueva versión. Prefiere MJML para email
 responsive.

@@ -1,5 +1,7 @@
 # Contactos, listas y segmentos
 
+[Guía común](../guides/import-contacts.md) · [Conceptos](../product/audience.md) · [Webapp](../console/audience.md)
+
 Solicita los permisos `contacts:read`, `contacts:write`, `lists:read`,
 `lists:write`, `events:read`, `events:write` y `segments:read` / `segments:write`
 según las operaciones necesarias.

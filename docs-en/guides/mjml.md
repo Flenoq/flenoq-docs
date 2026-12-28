@@ -1,29 +1,12 @@
-# Build an MJML template
+# Create and validate reusable content
 
-In the console you can create the template with blocks, without writing MJML. The CLI still accepts the same source. Keep MJML in a file and use variables for personalized content. Versions are immutable.
+**Goal:** prepare a verifiable template version before sending.
 
-Save this as `welcome.mjml`:
+**Concept:** [templates and blocks](../product/templates.md).
 
-```xml
-<mjml>
-  <mj-body>
-    <mj-section><mj-column>
-      <mj-text>Hello {{.Name}}</mj-text>
-    </mj-column></mj-section>
-  </mj-body>
-</mjml>
-```
+1. Define a name, subject and MJML or HTML content. Identify required variables; names are case-sensitive.
+2. For a reusable fragment, save a block and reference its key and version.
+3. Preview with representative values. Fix compilation errors and check text and layout.
+4. Save the version. Sends and notifications reference the chosen version; saving another does not change the previous one.
 
-```sh
-flenoq templates create --name Welcome --subject 'Hello {{.Name}}' --mjml-file welcome.mjml
-flenoq templates list
-flenoq templates render TEMPLATE_UUID --var Name=Ana --html-out preview.html
-```
-
-Review the preview, then send using the version ID returned by the API:
-
-```sh
-flenoq messages send --to recipient@example.com --template-version VERSION_UUID --var Name=Ana --idempotency-key welcome-001
-```
-
-For shared components, see [template blocks](../cli/plantillas.md).
+**How to:** [Web app](../console/content.md) · [CLI](../cli/plantillas.md).

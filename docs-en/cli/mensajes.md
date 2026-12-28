@@ -1,5 +1,7 @@
 # Providers and messages
 
+[Shared guide](../guides/first-email.md) · [Concepts](../product/delivery.md) · [Web app](../console/first-send.md)
+
 ## Configure an outbound provider
 
 Use `providers:manage` to change providers and `providers:read` to inspect them.

@@ -1,5 +1,15 @@
-# Tenants y workspaces
+# Workspaces
 
-Un tenant agrupa workspaces. Cada workspace tiene sus propios datos y configuración de proveedores. Los roles del tenant y los permisos del workspace determinan las operaciones disponibles.
+![Instancia con tenants y workspaces delimitados](../assets/concepts/organization.svg)
 
-Usa los [contextos de la CLI](../cli/contextos.md) para definir un valor predeterminado o cambiarlo en un comando. Los nombres identifican contextos en la CLI; cada petición sigue sujeta a autorización.
+## ¿Cuántos workspaces necesito?
+
+**Un solo workspace es suficiente.** No necesitas crear varios. Cada workspace pertenece a un tenant y aísla los datos y la configuración de correo en su propia base de datos.
+
+Puedes añadir workspaces cuando quieras separar aplicaciones, proyectos o unidades de negocio dentro del mismo tenant. Por ejemplo, una aplicación de facturación y otra de soporte pueden usar workspaces distintos sin desplegar otra instancia de Flenoq.
+
+## Acceso
+
+Los permisos y las claves técnicas se limitan a los ámbitos autorizados. Cambiar de workspace no concede acceso al otro. Un workspace no requiere un servidor PostgreSQL independiente.
+
+[Tenants](tenants.md) · [Workspaces](workspaces.md)

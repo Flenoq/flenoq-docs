@@ -1,17 +1,15 @@
-# Notificaciones transaccionales
+# Notificaciones
 
-Una notificación es una clave estable, por ejemplo `welcome`, unida a una versión concreta de plantilla. La aplicación envía con esa clave y los valores de las variables; no hace falta pegar el UUID de la versión.
+Una notificación define un contrato estable entre una aplicación y el contenido de un mensaje. Se identifica por una clave y referencia una versión concreta de plantilla con sus variables.
 
-Transactional es el catálogo: qué puede enviar la aplicación y si la clave está activa. Messages es el historial de lo que salió.
+![Clave → Versión de plantilla → Mensaje](../assets/concepts/notifications.svg)
 
-## Flujo en la consola
+## Cómo funciona
 
-1. Crea o edita la plantilla. Si el asunto o el cuerpo usan `{{.Name}}`, esa variable forma parte del envío. Los nombres distinguen mayúsculas: `Name` no es `name`.
-2. Abre Notificaciones transaccionales, crea la clave y elige la plantilla por nombre. La consola detecta las variables y las deja en la definición.
-3. Copia la clave o el ejemplo de API. La aplicación envía con `POST .../messages`, `notification_id` y `variables`. En la consola puedes probar esa clave y abrir sus mensajes.
+La aplicación envía la clave y los valores requeridos. Por ejemplo, `welcome` puede recibir el nombre del usuario. Mantén nombres y mayúsculas de variables coherentes.
 
-El envío de producción no se hace desde la consola. El envío manual en Messages sirve para pruebas o un caso puntual.
+## Consideraciones
 
-La aceptación del mensaje no confirma la entrega. Consulta el estado en el historial de Mensajes. Desde una definición, **Mensajes** abre ese historial filtrado por la clave.
+Crear otra versión de plantilla no cambia la notificación existente. Vincula explícitamente la nueva versión y revisa el historial. Una solicitud aceptada no garantiza entrega.
 
-Los comandos equivalentes están en [plantillas y notificaciones](../cli/plantillas.md).
+[Guía práctica](../guides/notifications.md)

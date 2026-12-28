@@ -4,16 +4,18 @@ Flenoq is a self-hostable, multi-tenant email platform. Start with a workflow or
 
 ## Choose your path
 
-- [Get started](guides/first-email.md): configure a provider and send your first email.
-- [Explore the product](product/index.md): understand workspaces, audiences and delivery.
-- [Use the CLI](cli/index.md): configure and operate Flenoq from a terminal.
+1. [Concepts](product/index.md): understand resources, relationships and constraints.
+2. [Shared guides](guides/index.md): decide what to do independently of the interface.
+3. Choose the [web app](console/index.md) or [CLI](cli/index.md) to perform the steps.
 - [Develop with the API](api.md) or [connect an MCP client](mcp.md).
-- [Self-host Flenoq](installation.md): review deployment and security considerations.
+- [Self-host Flenoq](installation/index.md): review deployment and security considerations.
 
 ## Popular workflows
+
+- [Send your first email](guides/first-email.md)
 
 - [Send through a sandbox](guides/sandbox.md)
 - [Build an MJML template](guides/mjml.md)
 - [Import contacts](guides/import-contacts.md)
 
-Use the navigation to browse task guides, product concepts and reference material.
+The web app and CLI operate on the same resources. Permissions and available options depend on the operation.

@@ -1,4 +1,4 @@
-"""Check bilingual CLI coverage and local links in the combined static build."""
+"""Check bilingual section coverage and local links in the combined static build."""
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -17,11 +17,23 @@ class Links(HTMLParser):
         self.links.extend(value for key, value in attrs if key in {"href", "src"} and value)
 
 
-for section in ("cli", "guides", "product"):
+for section in ("cli", "guides", "product", "console"):
     es = {p.name for p in (ROOT / "docs" / section).glob("*.md")}
     en = {p.name for p in (ROOT / "docs-en" / section).glob("*.md")}
     if es != en or not en:
         errors.append(f"{section} translations differ: es={es - en}, en={en - es}")
+
+# Shared guides must point to the concept and both interface-specific paths.
+for root in ("docs", "docs-en"):
+    for guide in (ROOT / root / "guides").glob("*.md"):
+        if guide.name == "index.md":
+            continue
+        content = guide.read_text(encoding="utf-8")
+        for section in ("product", "console", "cli"):
+            if f"../{section}/" not in content:
+                errors.append(f"{guide.relative_to(ROOT)}: missing {section} link")
+        if "```" in content:
+            errors.append(f"{guide.relative_to(ROOT)}: put interface commands in the CLI section")
 
 
 for page in SITE.rglob("*.html"):

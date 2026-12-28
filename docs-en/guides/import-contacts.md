@@ -1,13 +1,12 @@
 # Import contacts safely
 
-Prepare a CSV with `email` and `profile_json` columns. Quote JSON according to CSV rules. Do not include contacts without a valid basis for processing.
+**Goal:** import profiles without granting implicit subscriptions.
 
-```sh
-flenoq contacts validate < contacts.csv
-flenoq contacts import --idempotency-key import-001 < contacts.csv
-flenoq contacts list
-```
+**Concept:** [contacts, lists and segments](../product/audience.md).
 
-Validation does not write. Each batch supports up to 1,000 rows and 1 MiB. Imports do not change list subscriptions; record consent separately. Reuse the key for an uncertain retry, not for a different file.
+1. Prepare a CSV with `email` and `profile_json`. Quote JSON according to CSV rules. Each batch supports up to 1,000 rows and 1 MiB.
+2. Validate without writing data. Review errors and duplicates and correct the file.
+3. Import the validated batch. If the result is uncertain, reuse the same idempotency key for the same file where the interface supports it.
+4. Check imported profiles. Record subscriptions separately with a valid consent source.
 
-See [contacts and segments](../cli/contactos.md) for subscriptions and pagination.
+**How to:** [Web app](../console/audience.md) · [CLI](../cli/contactos.md).

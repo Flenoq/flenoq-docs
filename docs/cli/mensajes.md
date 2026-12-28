@@ -1,5 +1,7 @@
 # Proveedores y mensajes
 
+[Guía común](../guides/first-email.md) · [Conceptos](../product/delivery.md) · [Webapp](../console/first-send.md)
+
 ## Configurar una salida
 
 Solicita `providers:manage` para modificar proveedores y `providers:read`

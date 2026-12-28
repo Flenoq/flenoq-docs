@@ -27,22 +27,35 @@ bun run build
 
 The build first writes English to `site/`, then Spanish to `site/es/`. Publish
 the combined directory only after both builds succeed. The check verifies
-local links and matching CLI, guide and product pages. For subpath hosting, adjust the absolute
+local links and matching pages across both languages. For subpath hosting, adjust the absolute
 language links in both configurations and the link checker.
 
 ## Estructura / Structure
 
 - `docs/`: Spanish pages; configuration in `zensical.es.toml`.
 - `docs-en/`: English pages; default configuration in `zensical.toml`.
-- `guides/`: task-oriented walkthroughs in both languages.
-- `product/`: product concepts, separate from command reference.
-- `cli/`: independent CLI section in both languages.
+- `product/`: canonical concepts, resource relationships and constraints.
+- `guides/`: shared workflows describing **what** to do, independent of the interface.
+- `console/`: web app instructions describing **where and how** to act in the UI.
+- `cli/`: commands, options and recipes for the terminal.
 - API and MCP live under Developers; installation, security and operations under Self-hosting.
 - Edit the navigation in both Zensical configs when adding a page.
 - `assets/brand/`: copies of the approved-for-this-site assets from
   `internal-docs/branding/propuesta-01`. Update both copies together.
 
+Link concepts to shared guides and both interfaces. Keep business rules in
+concepts and shared steps in guides; put clicks and commands in their
+respective interface sections. Preserve meaningful differences between clients
+instead of promising unsupported parity.
+
 Keep translated pages and navigation in sync. Document implemented behavior
 against the CLI source and server OpenAPI; never include real secrets. The
 generated `site/` directory is not versioned. To update Python dependencies,
 run `uv lock --upgrade` and validate the build before committing the lockfile.
+
+## GitHub Pages
+
+The `Deploy documentation to GitHub Pages` workflow builds both languages
+and deploys the combined site on pushes to `main`. In repository settings,
+set Pages' source to **GitHub Actions**. The build adjusts root-relative
+language links to the Pages base path; local preview remains at `/`.

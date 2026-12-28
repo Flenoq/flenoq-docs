@@ -1,13 +1,12 @@
 # Importar contactos de forma segura
 
-Prepara un CSV con columnas `email` y `profile_json`. Escapa el JSON según las reglas de CSV. No incluyas contactos sin una base válida para su tratamiento.
+**Objetivo:** incorporar perfiles sin conceder suscripciones implícitas.
 
-```sh
-flenoq contacts validate < contacts.csv
-flenoq contacts import --idempotency-key import-001 < contacts.csv
-flenoq contacts list
-```
+**Concepto:** [contactos, listas y segmentos](../product/audience.md).
 
-La validación no escribe datos. Cada lote admite hasta 1.000 filas y 1 MiB. La importación no cambia las suscripciones; registra el consentimiento por separado. Reutiliza la clave al reintentar una operación incierta, no para otro archivo.
+1. Prepara un CSV con `email` y `profile_json`. Escapa el JSON según las reglas de CSV. Cada lote admite hasta 1.000 filas y 1 MiB.
+2. Valida sin escribir datos. Revisa errores y duplicados y corrige el archivo.
+3. Importa el lote validado. Si el resultado es incierto, reutiliza la misma clave de idempotencia para el mismo archivo cuando la interfaz lo permita.
+4. Comprueba los perfiles importados. Registra las suscripciones por separado, con una fuente de consentimiento válida.
 
-Consulta [contactos y segmentos](../cli/contactos.md) para suscripciones y paginación.
+**Cómo hacerlo:** [Webapp](../console/audience.md) · [CLI](../cli/contactos.md).

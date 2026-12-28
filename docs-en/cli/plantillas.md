@@ -1,5 +1,7 @@
 # Templates and blocks
 
+[Shared guide](../guides/mjml.md) · [Concepts](../product/templates.md) · [Web app](../console/content.md)
+
 Request `templates:read` or `templates:write` as appropriate. Versions are
 immutable: updating creates a new version. Prefer MJML for responsive email.
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img">
+ <title>Flenoq instance: tenants and workspaces</title>
+ <rect x="1" y="1" width="898" height="388" rx="18" fill="#10283f" stroke="#438999" stroke-width="2"/>
+ <g font-family="system-ui,sans-serif" fill="#f3fbfa">
+ <text x="28" y="37" font-size="21" font-weight="700">Flenoq instance</text>
+ <g fill="#174858" stroke="#48cdbb" stroke-width="2">
+ <rect x="26" y="62" width="534" height="300" rx="14"/>
+ <rect x="578" y="62" width="296" height="300" rx="14"/>
+ </g>
+ <g font-size="20" font-weight="700" fill="#65e0cb">
+ <text x="46" y="94">Tenant A</text><text x="598" y="94">Tenant B</text>
+ </g>
+ <g fill="#10283f" stroke="#80b7ef" stroke-width="2">
+ <rect x="46" y="118" width="238" height="210" rx="12"/>
+ <rect x="302" y="118" width="238" height="210" rx="12"/>
+ <rect x="598" y="118" width="256" height="210" rx="12"/>
+ </g>
+ <g font-size="19" font-weight="700" fill="#a6d4ff">
+ <text x="62" y="153">Workspace 1</text><text x="318" y="153">Workspace 2</text><text x="614" y="153">Workspace 3</text>
+ </g>
+ <g font-size="16" fill="#c6dce7">
+ <text x="62" y="195">Email data &amp; delivery</text>
+ <text x="318" y="195">Email data &amp; delivery</text>
+ <text x="614" y="195">Email data &amp; delivery</text>
+ </g>
+ </g></svg>

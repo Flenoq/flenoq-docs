@@ -89,7 +89,14 @@ nav = [
     { "Security" = "security.md" },
     { "Operations" = "operations.md" },
   ] },
-  { "Contributing" = "contributing.md" },
+  { "Contributing" = [
+    { "Contributing" = "contributing.md" },
+    { "Reporting bugs" = "contributing/bugs.md" },
+    { "Git strategy" = "contributing/git-strategy.md" },
+    { "Contribution lifecycle" = "contributing/lifecycle.md" },
+    { "Releases and versioning" = "contributing/releases.md" },
+    { "Local development" = "contributing/development.md" },
+  ] },
 ]
 
 [project.theme]

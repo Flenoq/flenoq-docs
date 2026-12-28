@@ -1,21 +1,25 @@
-# Flenoq
+# Flenoq documentation
 
-Flenoq is a self-hostable, multi-tenant email platform. Start with a workflow or choose the interface you use.
+The open-source multi-tenant email platform. Explore its concepts, deploy your instance and start sending from the web app, CLI or API.
 
-## Choose your path
+![Flenoq — Open-source email platform](assets/brand/github-social-preview.svg)
 
-1. [Concepts](product/index.md): understand resources, relationships and constraints.
-2. [Shared guides](guides/index.md): decide what to do independently of the interface.
-3. Choose the [web app](console/index.md) or [CLI](cli/index.md) to perform the steps.
-- [Develop with the API](api.md) or [connect an MCP client](mcp.md).
-- [Self-host Flenoq](installation/index.md): review deployment and security considerations.
+## Explore the documentation
+
+<div class="home-grid">
+<a class="home-card" href="installation/"><span class="home-card-icon" aria-hidden="true">◈</span><strong>Installation and configuration</strong><span>Deploy Flenoq and configure your instance.</span></a>
+<a class="home-card" href="product/"><span class="home-card-icon" aria-hidden="true">▦</span><strong>Concepts</strong><span>Understand tenants, workspaces and email resources.</span></a>
+<a class="home-card" href="console/"><span class="home-card-icon" aria-hidden="true">▣</span><strong>Web app</strong><span>Operate Flenoq from the console.</span></a>
+<a class="home-card" href="cli/"><span class="home-card-icon" aria-hidden="true">⌘</span><strong>CLI reference</strong><span>Manage resources from the terminal.</span></a>
+<a class="home-card" href="api/"><span class="home-card-icon" aria-hidden="true">⌁</span><strong>API and MCP</strong><span>Integrate applications and agents.</span></a>
+<a class="home-card" href="guides/"><span class="home-card-icon" aria-hidden="true">→</span><strong>Shared guides</strong><span>Follow practical workflows step by step.</span></a>
+</div>
 
 ## Popular workflows
 
-- [Send your first email](guides/first-email.md)
+- [Send your first email](guides/first-email/)
+- [Test without external delivery](guides/sandbox/)
+- [Build an MJML template](guides/mjml/)
+- [Import contacts](guides/import-contacts/)
 
-- [Send through a sandbox](guides/sandbox.md)
-- [Build an MJML template](guides/mjml.md)
-- [Import contacts](guides/import-contacts.md)
-
-The web app and CLI operate on the same resources. Permissions and available options depend on the operation.
+[Connect an MCP client](mcp.md).

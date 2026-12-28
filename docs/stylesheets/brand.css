@@ -76,3 +76,48 @@
 .md-nav__link:focus-visible .status-badge::after,
 .status-badge:focus-visible::after { visibility: visible; }
 .status-new { color: inherit; }
+
+/* Documentation landing page */
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .75rem;
+  margin: 1rem 0 1.5rem;
+}
+.md-typeset .home-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .35rem;
+  padding: 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .55rem;
+  color: var(--md-default-fg-color);
+  text-decoration: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.md-typeset .home-card:hover, .md-typeset .home-card:focus-visible {
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 2px 12px #007f8320;
+}
+.home-card-icon {
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: .4rem;
+  background: #007f831a;
+  color: var(--md-accent-fg-color);
+  font-size: 1.1rem;
+}
+.home-card strong { color: var(--md-default-fg-color); }
+.home-card > span:last-child { color: var(--md-default-fg-color--light); }
+.md-typeset img[src$="github-social-preview.svg"] {
+  display: block;
+  width: 100%;
+  border-radius: .65rem;
+  margin: 1.2rem 0 1.8rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .home-card { transition: none; }
+}
